@@ -30,12 +30,13 @@ Over my career I've led monolith-to-distributed and serverless migrations, appli
 - [Simple Newsletter](https://github.com/iyaki/simple-newsletter) — Free service that turns RSS & Atom feeds into email newsletters. Live at [simple-newsletter.com](https://simple-newsletter.com/).
 - [skills-update](https://github.com/iyaki/skills-update) — GitHub Action for dependabot-like automated AI-agent skills management, with safe commits and path policies.
 - [web-archiver](https://github.com/iyaki/web-archiver) — Lightweight Go CLI to save websites on the Internet Archive.
+- [Reglint](https://github.com/reglint/reglint) — Regex-based static code analysis linter: define custom rules in YAML, scan any repo, fail CI on findings, emit PR annotations and SARIF for code scanning.
 
 ## Core stack
 
 - **Backend & data:** Go, PHP, Node.js, TypeScript, MySQL, PostgreSQL, Redis.
-- **Frontend:** React, Vue.js, vanilla JS, semantic HTML, modern CSS.
-- **Architecture & infra:** AWS, Cloudflare, Docker, Devcontainers, GNU/Linux, CI/CD.
+- **Frontend:** React, Vue.js, vanilla JS, HTMX, semantic HTML, modern CSS.
+- **Architecture & infra:** AWS, Cloudflare, Nix, Docker, Devcontainers, GNU/Linux, CI/CD.
 - **AI-native SDLC:** Spec-Driven Development, agentic loops, MCP tooling, Claude Code, OpenCode, Oh My Pi.
 
 ## Short bio
